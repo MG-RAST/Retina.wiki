@@ -7,7 +7,7 @@ You can use stm to connect to the database server and retrieve the data. The dat
 
 To do this you create an HTML page that includes retina and stm and on page load instanciates your application widget. The widget handles the action flow. It initializes stm, it makes a call to get the data. It formats the data so it suits the table renderer, then instanciates the table renderer. It adds a callback to the table and has a function to have stm retrieve the detail data. It then displays the details and instanciates a pie-chart-renderer.
 
-# directory setup
+## directory setup
 To setup your first retina webapp, create a folder to host your project and clone the Retina repository into it.
 
 ```mkdir RetinaTutorial
@@ -26,5 +26,5 @@ The root directory will host all of your html files (if you choose to have more 
 
 If you open the tutorial.html file in your browser, you will see the initial version of the tutorial app.
 
-# HTML setup
+## HTML setup
 Open the tutorial.html in your favorite text editor so we can take a closer look at what is happening.
