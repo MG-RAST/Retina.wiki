@@ -3,7 +3,7 @@
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
-# convenience functions
+# basic functions
 * keys
 * values
 * traverse
