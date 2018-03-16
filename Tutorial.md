@@ -14,11 +14,13 @@ cd RetinaTutorial
 git clone git@github.com:MG-RAST/Retina.git
 ```
 
-Now copy the tutorial.html from the tutorial directory to your main directory. For your other resources you should create a couple of directories to keep things organized. Then copy the tutorial widget into your widget directory.
+Now copy the tutorial.html from the tutorial directory to your main directory. For your other resources you should create a couple of directories to keep things organized. Then copy the tutorial widget into your widget directory, the config file into the js directory and the stylesheet into the css directory.
 
 ```cp Retina/tutorial/tutorial.html .
 mkdir widgets css images js
 cp Retina/tutorial/widget.tutorial.js widgets/
+cp Retina/tutorial/config.js js/
+cp Retina/tutorial/tutorial.css css/
 ```
 
 The root directory will host all of your html files (if you choose to have more than one). Stylesheets are placed in the css directory, images in the image directory. The js directory will host your config file (if you need one) and external libraries you want to include. The widgets directory holds all of the control widgets of you webapplication.
@@ -36,24 +38,27 @@ Open the tutorial.html in your favorite text editor so we can take a closer look
     <title>Retina Turorial</title>
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     
-
     <!-- bootstrap style-->
     <link rel="stylesheet" href="Retina/css/bootstrap.min.css">
+
+    <!-- custom style-->
+    <link rel="stylesheet" href="css/tutorial.css">
     
     <!-- javascript files-->
     <script type="text/javascript" src="Retina/js/stm.js"></script>
     <script type="text/javascript" src="Retina/js/retina.js"></script>
     <script type="text/javascript" src="Retina/js/jquery.min.js"></script>
     <script type="text/javascript" src="Retina/js/bootstrap.min.js"></script>
+
+    <!-- config file-->
+    <script type="text/javascript" src="js/config.js"></script>
     
     <!--initialization-->
     <script type="text/javascript">
     jQuery(document).ready(function() {
 	stm.init({});
         Retina.init({ widget_resource: "widgets" });
-        var field = document.getElementById("content");
-        field.innerHTML = "This shouldn't be here!";
-	Retina.load_widget("tutorial").then( function () {
+        Retina.load_widget("tutorial").then( function () {
             Retina.Widget.create("tutorial", { "target": document.getElementById("content")});
         });
     });
@@ -68,3 +73,29 @@ Open the tutorial.html in your favorite text editor so we can take a closer look
   </body>
 </html>
 ```
+
+In the head section of the HTML document we load the bootstrap style and the basic required javascript files for Retina, stm, jQuery and Bootstrap. Your custom stylesheet and config file is also added here.
+
+The next part is the application initialization. Since we need to make sure this happens after all content of the page, including all javascript files are loaded, we use the jQuery document ready function.
+
+```<!--initialization-->
+    <script type="text/javascript">
+    jQuery(document).ready(function() {
+	stm.init({});
+        Retina.init({ widget_resource: "widgets" });
+        Retina.load_widget("tutorial").then( function () {
+            Retina.Widget.create("tutorial", { "target": document.getElementById("content")});
+        });
+    });
+    </script>
+```
+
+The init function of both stm and Retina are called. They both accept a parameter object. For the purpose of this tutorial we do not need additional options for stm, but we do need to tell Retina where to look for widgets. This is done via the ``widget_resource`` parameter and is a path relative to the HTML base.
+
+The next line loads the tutorial widget. Since we just told Retina where to find the widgets, all we need is the widget name. The actual file that contains the widget must always be prefixed ``widget.`` followed by the widget name and ending in ``.js``. The load_widget function returns a promise so we can call the create function as soon as the loading has completed.
+
+The create function receives the name of the widget as the first parameter and an object of options as the second. All widgets should have at least a ``target`` parameter, specifying the DOM element that should contain the content the widget produces. You could additionally or alternatively place target divs for different parts of your application into the HTML and reference those later in your widget.
+
+The div passed to the tutorial widget is referenced by the id property, you can find it in the body section of the HTML document.
+
+If everything went according to plan, your should see the hello world app in your browser. This concludes the first part of the tutorial. The next section will cover [widgets and renderers](Tutorial:widgets_and_renderers).
