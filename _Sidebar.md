@@ -1,5 +1,5 @@
 # [Home](Home)
-# [Tutorial](getting_started)
+# [Tutorial](getting-started)
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
