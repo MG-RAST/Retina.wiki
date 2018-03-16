@@ -52,7 +52,7 @@
 * Array.min
 * String.hexDecode
 * String.hexEncode
-# [Renderers](renderer-list)
+# [renderers](renderer-list)
 * arranger
 * boxplot
 * cvfield
