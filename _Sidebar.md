@@ -3,3 +3,6 @@
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
+# [Retina functions](retina-functions)
+# [stm functions](stm-functions)
+# [Renderers](renderer-list)
