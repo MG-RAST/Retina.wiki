@@ -1,4 +1,3 @@
-## Introduction
 This set of small tutorials will give you an introduction on how to use and extend the retina framework. But what does the retina framework do?
 
 Imagine you have a web page that features a table. The data for the table is located in a database on your server that makes it available via a REST API. You want your users to be able to filter and sort the table, then pick a row and show a detail view of that item. The detail view shows so text and a pie-chart.
