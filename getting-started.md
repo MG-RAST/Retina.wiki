@@ -98,4 +98,6 @@ The create function receives the name of the widget as the first parameter and a
 
 The div passed to the tutorial widget is referenced by the id property, you can find it in the body section of the HTML document.
 
-If everything went according to plan, your should see the hello world app in your browser. This concludes the first part of the tutorial. The next section will cover [widgets and renderers](Tutorial:widgets_and_renderers).
+If everything went according to plan, your should see the hello world app in your browser. This concludes the first part of the tutorial. The next section will cover
+
+[widgets and renderers](widgets-and-renderers).
