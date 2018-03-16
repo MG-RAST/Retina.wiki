@@ -14,12 +14,13 @@ cd RetinaTutorial
 git clone git@github.com:MG-RAST/Retina.git
 ```
 
-Now copy the tutorial.html from the tutorial directory to your main directory. For your other resources you should create a couple of directories to keep things organized. Then copy the tutorial widget into your widget directory, the config file into the js directory and the stylesheet into the css directory.
+Now copy the tutorial.html from the tutorial directory to your main directory. For your other resources you should create a couple of directories to keep things organized. Then copy the tutorial widget into your widget directory, the config file into the js directory, your favicon into the image directory and the stylesheet into the css directory.
 
 ```cp Retina/tutorial/tutorial.html .
 mkdir widgets css images js
 cp Retina/tutorial/widget.tutorial.js widgets/
 cp Retina/tutorial/config.js js/
+cp Retina/tutorial/favicon.ico images/
 cp Retina/tutorial/tutorial.css css/
 ```
 
