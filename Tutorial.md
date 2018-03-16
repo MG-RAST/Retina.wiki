@@ -12,13 +12,15 @@ To setup your first retina webapp, create a folder to host your project and clon
 
 ```mkdir RetinaTutorial
 cd RetinaTutorial
-git clone git@github.com:MG-RAST/Retina.git```
+git clone git@github.com:MG-RAST/Retina.git
+```
 
 Now copy the tutorial.html from the tutorial directory to your main directory. For your other resources you should create a couple of directories to keep things organized. Then copy the tutorial widget into your widget directory.
 
 ```cp Retina/tutorial/tutorial.html .
 mkdir widgets css images js
-cp Retina/tutorial/widget.tutorial.js widgets/```
+cp Retina/tutorial/widget.tutorial.js widgets/
+```
 
 The root directory will host all of your html files (if you choose to have more than one). Stylesheets are placed in the css directory, images in the image directory. The js directory will host your config file (if you need one) and external libraries you want to include. The widgets directory holds all of the control widgets of you webapplication.
 
