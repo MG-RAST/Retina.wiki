@@ -17,7 +17,12 @@ This section will cover how widgets and renderers work together. It presumes you
     }
     
     widget.display = function (params) {
+	var widget = this;
+	var target = params.target;
+	
 	params.target.innerHTML = "<p>Hello World</p>";
+
+	return widget;
     };
 
 })();
@@ -35,7 +40,6 @@ To add a renderer to our app, we first create a DOM element to host it. To do so
 ```
 widget.display = function (params) {
     var widget = this;
-
     var target = params.target;
 
     var rendererTarget = document.createElement('div');
