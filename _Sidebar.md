@@ -3,7 +3,7 @@
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
-# Retina functions
+# convenience functions
 * keys
 * values
 * traverse
@@ -27,7 +27,7 @@
 * d2h
 * h2d
 * md5
-# Retina matrix functions
+# matrix functions
 * pca
 * transpose
 * logMatrix
@@ -41,8 +41,7 @@
 * copyMatrix
 * clusterDistance
 * cluster
-
-# Retina prototypes
+# prototypes
 * Number.round
 * Number.baseSize
 * Number.byteSize
@@ -53,7 +52,6 @@
 * Array.min
 * String.hexDecode
 * String.hexEncode
-# [stm functions](stm-functions)
 # [Renderers](renderer-list)
 * arranger
 * boxplot
@@ -69,8 +67,29 @@
 * matrix
 * metadata
 * notebook
-renderer.paragraph.js 	renderer.pdf.js
-renderer.plot.js 	renderer.progress.js
-renderer.slider.js 	renderer.stmbrowse.js
-renderer.svg.js 	renderer.svg2.js
-renderer.table.js 	renderer.tree.js
+* paragraph
+* pdf
+* plot
+* progress
+* slider
+* stmbrowse
+* svg
+* svg2
+* table
+* tree
+# [stm functions](stm-functions)
+* add_repository
+* remove_repository
+* default_repository
+* import_data
+* file_upload
+* get_objects
+* delete_object
+* delete_objects
+* delete_object_type
+* readHardStorage
+* existsHardStorage
+* clearHardStorage
+* updateHardStorage
+* dump
+* saveAs
