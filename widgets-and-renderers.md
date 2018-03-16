@@ -1,1 +1,1 @@
-This section will cover how Widgets and Renderers work together.
+This section will cover how Widgets and Renderers work together. It presumes you have completed the [previous section](
