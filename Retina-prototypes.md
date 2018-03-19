@@ -1,0 +1,10 @@
+* Number.round
+* Number.baseSize
+* Number.byteSize
+* Number.timestring
+* Number.formatString
+* Number.padLeft
+* Array.max
+* Array.min
+* String.hexDecode
+* String.hexEncode
