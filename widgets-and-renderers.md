@@ -70,7 +70,14 @@ widget.display = function (params) {
     var myTable = Retina.Renderer.create('table',
         { 'target': rendererTarget,
           'data': Retina.RendererInstances.table[0].exampleData() } );
-     
+    myTable.render();
+
     return widget;
 };
+```
+Once the table is created via the ``Retina.Renderer.create`` method, it still needs to be rendered by calling the ``render`` function. You can update the parameters of a renderer at any time and then call the ``render`` function again to display the new data. You can access the parameters of the created renderer via the ``settings`` property. For example, lets make the cells in the table editable.
+
+```
+    myTable.settings.editable = true;
+    myTable.render();
 ```
