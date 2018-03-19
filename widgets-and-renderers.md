@@ -48,3 +48,27 @@ widget.display = function (params) {
     return widget;
 };
 ```
+In order to use a renderer, it needs to be loaded first. This is done in the setup section of the widget.
+
+```
+widget.setup = function () {
+    return [
+        Retina.load_renderer("table")
+    ];
+};
+```
+This will cause the table renderer to be loaded when the widget is loaded. Retina takes care that multiple calls to load the same renderer do not cause multi-loading of the renderer code. Now that the table renderer is loaded, we can use it in the display section of the widget. Since we already have a place to put the table, all we need is some data. The table requires at least a list of column headers and some data. If you want to try out a renderer and do not have data, most of them come with a function called ``exampleData`` that returns trivial data to test what the renderer does.
+
+```
+widget.display = function (params) {
+    var widget = this;
+    var target = params.target;
+
+    var rendererTarget = document.createElement('div');
+    target.appendChild(rendererTarget);
+   
+    var myTable = Retina.Renderer.create('table', { 'target': rendererTarget, 'data': Retina.RendererInstances.table[0].exampleData() } );
+     
+    return widget;
+};
+```
