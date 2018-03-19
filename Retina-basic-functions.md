@@ -1,4 +1,4 @@
-* keys
+## keys
 
 _Retina.keys(object, noFunctions)_
 
