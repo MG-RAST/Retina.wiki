@@ -78,7 +78,7 @@
 * svg2
 * table
 * tree
-# stm
+# [stm](stm)
 ## [functions](stm-functions)
 * add_repository
 * remove_repository
