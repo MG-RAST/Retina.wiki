@@ -67,7 +67,9 @@ widget.display = function (params) {
     var rendererTarget = document.createElement('div');
     target.appendChild(rendererTarget);
    
-    var myTable = Retina.Renderer.create('table', { 'target': rendererTarget, 'data': Retina.RendererInstances.table[0].exampleData() } );
+    var myTable = Retina.Renderer.create('table',
+        { 'target': rendererTarget,
+          'data': Retina.RendererInstances.table[0].exampleData() } );
      
     return widget;
 };
