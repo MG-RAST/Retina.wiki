@@ -22,22 +22,40 @@ _Retina.propSort(property, direction)_
 
 This can be used as a sorting function in ``array.sort()``. The array must contain objects which will be sorted by the property ``property``. Default sort order is alphabetically ascending. Setting ``direction`` to true will sort descending.
 ***
-* mouseCoords
-* capitalize
-* wait
-* dateString
-* uuidv4
-* findPos
-* numSort
-* sortDesc
-* stripHTML
-* svg2png
-* Base64
-* cgiParam
-* reverseComplement
-* log10
-* niceNum
-* niceScale
-* d2h
-* h2d
-* md5
+### mouseCoords
+***
+### capitalize
+***
+### wait
+***
+### dateString
+***
+### uuidv4
+***
+### findPos
+***
+### numSort
+***
+### sortDesc
+***
+### stripHTML
+***
+### svg2png
+***
+### Base64
+***
+### cgiParam
+***
+### reverseComplement
+***
+### log10
+***
+### niceNum
+***
+### niceScale
+***
+### d2h
+***
+### h2d
+***
+### md5
