@@ -97,4 +97,4 @@ By default Retina will look in the ``Retina/renderers`` directory for the render
 
 In the next section we will  take a look at the
 
- >> [data management with stm](data-management-with-stm)
+ [>> data management with stm](data-management-with-stm)
