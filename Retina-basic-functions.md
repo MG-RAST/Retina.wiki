@@ -23,8 +23,10 @@ _Retina.propSort(property, direction)_
 This can be used as a sorting function in ``array.sort()``. The array must contain objects which will be sorted by the property ``property``. Default sort order is alphabetically ascending. Setting ``direction`` to true will sort descending.
 ***
 ### mouseCoords
-***
-### capitalize
+
+_Retina.mouseCoords(event)_
+
+This can be called with an event to receive an object with the properties ``x`` and ``y`` which are the mouse coordinates relative to the top left corner of the HTML document.
 ***
 ### wait
 ***
