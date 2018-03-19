@@ -3,7 +3,8 @@
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
-# basic functions
+# Retina
+## basic functions
 * keys
 * values
 * traverse
@@ -27,7 +28,7 @@
 * d2h
 * h2d
 * md5
-# matrix functions
+## matrix functions
 * pca
 * transpose
 * logMatrix
@@ -41,7 +42,7 @@
 * copyMatrix
 * clusterDistance
 * cluster
-# prototypes
+## prototypes
 * Number.round
 * Number.baseSize
 * Number.byteSize
@@ -52,7 +53,7 @@
 * Array.min
 * String.hexDecode
 * String.hexEncode
-# [renderers](renderer-list)
+## [renderers](renderer-list)
 * arranger
 * boxplot
 * cvfield
@@ -77,7 +78,8 @@
 * svg2
 * table
 * tree
-# [stm functions](stm-functions)
+# stm
+## [functions](stm-functions)
 * add_repository
 * remove_repository
 * default_repository
