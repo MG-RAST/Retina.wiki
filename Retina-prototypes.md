@@ -8,3 +8,4 @@
 * Array.min
 * String.hexDecode
 * String.hexEncode
+* String.capitalize
