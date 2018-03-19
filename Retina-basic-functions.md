@@ -29,10 +29,22 @@ _Retina.mouseCoords(event)_
 This can be called with an event to receive an object with the properties ``x`` and ``y`` which are the mouse coordinates relative to the top left corner of the HTML document.
 ***
 ### wait
+
+_Retina.wait(milliseconds)_
+
+Synchronous function that will return after ``millliseconds`` milliseconds.
 ***
 ### dateString
+
+_Retina.dateString(date)_
+
+Given a date object or a string representing a date this function will return an ISO 8601 date-time.
 ***
 ### uuidv4
+
+_Retina.uuidv4(a, b)_
+
+Given two numbers ``a`` and ``b`` returns a RFC4122 compliant UUID v4.
 ***
 ### findPos
 ***
