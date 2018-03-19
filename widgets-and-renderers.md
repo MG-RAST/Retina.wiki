@@ -53,7 +53,7 @@ In order to use a renderer, it needs to be loaded first. This is done in the set
 ```
 widget.setup = function () {
     return [
-        Retina.load_renderer("table")
+        Retina.load_renderer('table')
     ];
 };
 ```
@@ -83,6 +83,18 @@ Once the table is created via the ``Retina.Renderer.create`` method, it still ne
 ```
 You can add multiple instances of the same renderer to a page. Retina stores a reference to every instanciated renderer in the ``Retina.RendererInstances`` object. The key is the name of the renderer and the value is a list of the actual instances. The 0 index is the base reference and the actual instances start at index 1. You can see in the example above how the base reference is used to retrieve the ``exampleData``. The myTable instance in the example would be stored in ``Retina.RendererInstances.table[1]``.
 
+You should browse through the available renderers in Retina via the renderer list in the menu. Of course you are welcome to create your own renderers. If you want to include a renderer that is not in the directory you picked in the ``Retina.init`` function, you can pass the directory to the setup call.
+
+```
+widget.setup = function () {
+    return [
+        Retina.load_renderer({'name': 'myrenderer', 'resource': 'renderers'})
+    ];
+};
+```
+
+By default Retina will look in the ``Retina/renderers`` directory for the renderer script files. Note that the directory is always relative to the html root directory.
+
 In the next section we will  take a look at the
 
->> data management with stm
+>> [data management with stm](data-management-with-stm)
