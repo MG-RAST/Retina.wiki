@@ -1,7 +1,19 @@
 * keys
+_Retina.keys(object, noFunctions)_
+Returns an array of keys of ``object``. If ``noFunctions`` is true, functions will be omitted in the array. This function only iterates over the topmost object level.
+***
 * values
+_Retina.values(object)_
+Returns an array of values of ``object``. This function only iterates over the topmost object level.
+***
 * traverse
+_Retina.traverse(object, function)_
+Calls ``function`` on each scalar value of an object. This will traverse the entire object hierarchy.
+***
 * propSort
+_Retina.propSort(property, direction)_
+This can be used as a sorting function in ``array.sort()``. The array must contain objects which will be sorted by the property ``property``. Default sort order is alphabetically ascending. Setting ``direction`` to true will sort descending.
+***
 * mouseCoords
 * capitalize
 * wait
