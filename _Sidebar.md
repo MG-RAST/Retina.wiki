@@ -42,7 +42,7 @@
 * copyMatrix
 * clusterDistance
 * cluster
-## prototypes
+## [prototypes](Retina-prototypes)
 * Number.round
 * Number.baseSize
 * Number.byteSize
