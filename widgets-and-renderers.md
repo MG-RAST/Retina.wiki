@@ -81,3 +81,6 @@ Once the table is created via the ``Retina.Renderer.create`` method, it still ne
     myTable.settings.editable = { 0: true };
     myTable.render();
 ```
+You can add multiple instances of the same renderer to a page. Retina stores a reference to every instanciated renderer in the ``Retina.RendererInstances`` object. The key is the name of the renderer and the value is a list of the actual instances. The 0 index is the base reference and the actual instances start at index 1. You can see in the example above how the base reference is used to retrieve the ``exampleData``. The myTable instance in the example would be stored in ``Retina.RendererInstances.table[1]``.
+
+In the next section we will  take a look at the
