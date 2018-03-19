@@ -1,0 +1,15 @@
+* add_repository
+* remove_repository
+* default_repository
+* import_data
+* file_upload
+* get_objects
+* delete_object
+* delete_objects
+* delete_object_type
+* readHardStorage
+* existsHardStorage
+* clearHardStorage
+* updateHardStorage
+* dump
+* saveAs
