@@ -1,0 +1,13 @@
+* pca
+* transpose
+* logMatrix
+* standardizeMatrix
+* normalizeMatrix
+* scaleMatrix
+* heatMatrix
+* average
+* mean
+* distanceMatrix
+* copyMatrix
+* clusterDistance
+* cluster
