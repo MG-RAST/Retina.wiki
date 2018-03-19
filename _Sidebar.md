@@ -3,8 +3,8 @@
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
-# Retina
-## basic functions
+# [Retina](Retina)
+## [basic functions](Retina-basic-functions)
 * keys
 * values
 * traverse
@@ -28,7 +28,7 @@
 * d2h
 * h2d
 * md5
-## matrix functions
+## [matrix functions](Retina-matrix-functions)
 * pca
 * transpose
 * logMatrix
