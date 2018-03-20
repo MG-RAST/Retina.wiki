@@ -32,8 +32,10 @@ To use IndexedDB you need to configure stm to do so. In the init function, set t
 
 To save the current status of the stm.DataStore into the IndexedDB, use the ``stm.dump`` method. Passing true as the first parameter enables the dump to IndexedDB. The second parameter is the optional database name, again defaulting to stm.
 
+For more details on how to use the IndexedDB with stm, check out the according function descriptions on the [stm functions page](stm-functions).
+
 ## REST API connection
-The stm module can connect to and query REST API resources that offer data. 
+The stm module can connect to and query REST API resources that offer data. In the ``stm.init`` function you can add a repository.
 
 ## functions
-For a list of all stm functions refer to the [stm functions](stm-functions) page.
+For a list of all stm functions refer to the [stm functions page](stm-functions).
