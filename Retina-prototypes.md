@@ -1,3 +1,4 @@
+## Number
 * Number.round
 * Number.baseSize
 * Number.byteSize
