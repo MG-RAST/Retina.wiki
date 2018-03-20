@@ -13,9 +13,18 @@ stm.DataStore.users = {
 }
 ```
 
-Now all javascript functions on the page can access this data. There is a function to dump this data to a file, ``stm.dump()``. It will open a download dialog that stores a textual dump of the data in the stm.DataStore. This dump can be loaded back into memory using the ``stm.file_upload`` function. It is used via an input type file element.
+Now all javascript functions on the page can access this data.
+
+## data persistence
+Depending on how and how much data was put into the stm.DataStore, significant time and bandwidth may have been used to get it there. Since the data is just in client memory, it will vanish as soon as the user leaves the current page or closes the browser. There are two ways offered by stm to make this data persistent, dumping to a file and IndexedDB.
+
+### file dump
+There is a function to dump this data to a file, ``stm.dump()``. It will open a download dialog that stores a textual dump of the data in the stm.DataStore. This dump can be loaded back into memory using the ``stm.file_upload`` function. It is used via an input type file element.
 
 ```
 <input type='file' onchange='stm.file_upload'>
 ```
 
+If a dump file is selected via this file dialog, it will be parsed and the contents loaded into the stm.DataStore.
+
+### IndexedDB
