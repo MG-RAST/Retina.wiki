@@ -28,3 +28,10 @@ There is a function to dump this data to a file, ``stm.dump()``. It will open a 
 If a dump file is selected via this file dialog, it will be parsed and the contents loaded into the stm.DataStore.
 
 ### IndexedDB
+To use IndexedDB you need to configure stm to do so. 
+
+## REST API connection
+The stm module can connect to and query REST API resources that offer data. 
+
+## functions
+For a list of all stm functions refer to the [stm functions](stm-functions) page.
