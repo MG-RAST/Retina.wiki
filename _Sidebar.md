@@ -8,5 +8,6 @@
 * [matrix functions](Retina-matrix-functions)
 * [prototypes](Retina-prototypes)
 * [renderers](Retina-renderers)
+* [widgets](Retina-widgets)
 # [stm](stm)
 * [functions](stm-functions)
