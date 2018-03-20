@@ -1,6 +1,6 @@
 This section will cover how widgets and renderers work together. It presumes you have completed the [previous section](getting-started). Now that the basic setup is done, we look at the tutorial widget. Open the ``widget.tutorial.js`` in your widget directory in your favorite text editor.
 
-```
+```javascript
 (function () {
     var widget = Retina.Widget.extend({
 	about: {
@@ -37,7 +37,7 @@ When the create function is called on a widget, an instance of the widget is cre
 ## adding a renderer
 To add a renderer to our app, we first create a DOM element to host it. To do so, we modify the display function.
 
-```
+```javascript
 widget.display = function (params) {
     var widget = this;
     var target = params.target;
@@ -50,7 +50,7 @@ widget.display = function (params) {
 ```
 In order to use a renderer, it needs to be loaded first. This is done in the setup section of the widget.
 
-```
+```javascript
 widget.setup = function () {
     return [
         Retina.load_renderer('table')
@@ -59,7 +59,7 @@ widget.setup = function () {
 ```
 This will cause the table renderer to be loaded when the widget is loaded. Retina takes care that multiple calls to load the same renderer do not cause multi-loading of the renderer code. Now that the table renderer is loaded, we can use it in the display section of the widget. Since we already have a place to put the table, all we need is some data. The table requires at least a list of column headers and some data. If you want to try out a renderer and do not have data, most of them come with a function called ``exampleData`` that returns trivial data to test what the renderer does.
 
-```
+```javascript
 widget.display = function (params) {
     var widget = this;
     var target = params.target;
@@ -77,7 +77,7 @@ widget.display = function (params) {
 ```
 Once the table is created via the ``Retina.Renderer.create`` method, it still needs to be rendered by calling the ``render`` function. You can update the parameters of a renderer at any time and then call the ``render`` function again to display the new data. You can access the parameters of the created renderer via the ``settings`` property. For example, lets make the cells in first column of the table editable.
 
-```
+```javascript
     myTable.settings.editable = { 0: true };
     myTable.render();
 ```
@@ -85,7 +85,7 @@ You can add multiple instances of the same renderer to a page. Retina stores a r
 
 You should browse through the available renderers in Retina via the renderer list in the menu. Of course you are welcome to create your own renderers. If you want to include a renderer that is not in the directory you picked in the ``Retina.init`` function, you can pass the directory to the setup call.
 
-```
+```javascript
 widget.setup = function () {
     return [
         Retina.load_renderer({'name': 'myrenderer', 'resource': 'renderers'})
