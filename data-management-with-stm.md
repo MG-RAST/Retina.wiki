@@ -4,7 +4,7 @@ Before we engage in API communication, lets take a look at the basic structure a
 
 ```javascript
 stm.DataStore.users = {
-  'juser': { 'firstname': 'joe',
+  "juser": { 'firstname': 'joe',
               'lastname': 'user',
               'age': 29 },
   'jblack': { 'firstname': 'jack',
