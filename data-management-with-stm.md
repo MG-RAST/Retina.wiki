@@ -2,7 +2,7 @@ The short term memory (stm) module supports the management of data in client mem
 
 Before we engage in API communication, lets take a look at the basic structure and simple functions of stm. The module stores all data in the property ``stm.DataStore``. The keys of this object are the data type names, the values are a hash where the key is a unique identifier of a data instance and the value the data itself. Lets assume we want to store user data.
 
-```
+```javascript
 stm.DataStore.users = {
   'juser': { 'firstname': 'joe',
               'lastname': 'user',
@@ -21,7 +21,7 @@ Depending on how and how much data was put into the stm.DataStore, significant t
 ### file dump
 There is a function to dump this data to a file, ``stm.dump()``. It will open a download dialog that stores a textual dump of the data in the stm.DataStore. You can pass one or more object types you want to export. For details look at the stm.dump function description on the [stm functions page](stm-functions). This dump can be loaded back into memory using the ``stm.file_upload`` function. It is used via an input type file element.
 
-```
+```html
 <input type='file' onchange='stm.file_upload'>
 ```
 
