@@ -16,12 +16,6 @@ _Retina.traverse(object, function)_
 
 Calls ``function`` on each scalar value of an object. This will traverse the entire object hierarchy.
 ***
-### propSort
-
-_Retina.propSort(property, direction)_
-
-This can be used as a sorting function in ``array.sort()``. The array must contain objects which will be sorted by the property ``property``. Default sort order is alphabetically ascending. Setting ``direction`` to true will sort descending.
-***
 ### mouseCoords
 
 _Retina.mouseCoords(event)_
@@ -47,29 +41,86 @@ _Retina.uuidv4(a, b)_
 Given two numbers ``a`` and ``b`` returns a RFC4122 compliant UUID v4.
 ***
 ### findPos
+
+_Retina.findPos(DOMObject)_
+
+Given a DOMObject returns an array of the x- and y-coordinates on the HTML page of that object.
+***
+### propSort
+
+_Retina.propSort(property, direction)_
+
+This can be used as a sorting function in ``array.sort()``. The array must contain objects which will be sorted by the property ``property``. Default sort order is alphabetically ascending. Setting ``direction`` to true will sort descending.
 ***
 ### numSort
+
+_Retina.numSort(a, b)_
+
+This can be used as a sorting function in ``array.sort()``. It will sort ascending numerically;
 ***
 ### sortDesc
+
+_Retina.sortDesc(a, b)_
+
+This can be used as a sorting function in ``array.sort()``. It will sort descending numerically or alphabetically depending on the data type in the array.
 ***
 ### stripHTML
+
+_Retina.stripHTML(string)_
+
+Given a string returns the string without any HTML tags.
 ***
 ### svg2png
+
+_Retina.svg2png(source, target, width, height)_
+
+This function converts an SVG image to PNG. ``source`` must be a selector string of an SVG element. ``target`` must be a DOMObject to hold the PNG image. ``width`` and ``height`` must be integers specifying the size of the target image.
 ***
 ### Base64
+
+_Retina.Base64.encode(string)_
+_Retina.Base64.decode(string)_
+
+Base64 encodes and decodes a string.
 ***
 ### cgiParam
+
+_Retina.cgiParam(paramName)_
+
+Returns the value of the CGI parameter ``paramName`` from URL.
 ***
 ### reverseComplement
+
+_Retina.reverseComplement(sequence)_
+
+Returns the reverse complement of the genome sequence ``sequence``.
 ***
 ### log10
-***
-### niceNum
+
+_Retina.log10(number)_
+
+Returns the log base 10 of ``number``.
 ***
 ### niceScale
+
+_Retina.niceScale({ min, max, ticks })_
+
+Given an object of parameters returns the minimum, maximum and tick-space of a scale in the return object ``{ 'min': niceMin, 'max': niceMax, 'space': tickSpace }``. The numbers of the scale will be "nice" numbers.
 ***
 ### d2h
+
+_Retina.d2h(number)_
+
+Returns the hexadecimal value of a decimal number.
 ***
 ### h2d
+
+_Retina.h2d(number)_
+
+Returns the decimal value of a hexadecimal number.
 ***
 ### md5
+
+_Retina.md5(string)_
+
+Returns the md5 sum of a string.
