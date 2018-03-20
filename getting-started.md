@@ -31,7 +31,8 @@ If you open the tutorial.html file in your browser, you will see the initial ver
 ## HTML setup
 Open the tutorial.html in your favorite text editor so we can take a closer look at what is happening.
 
-```<!DOCTYPE html>
+```html
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
