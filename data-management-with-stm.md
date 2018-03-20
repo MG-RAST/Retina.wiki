@@ -19,16 +19,18 @@ Now all javascript functions on the page can access this data.
 Depending on how and how much data was put into the stm.DataStore, significant time and bandwidth may have been used to get it there. Since the data is just in client memory, it will vanish as soon as the user leaves the current page or closes the browser. There are two ways offered by stm to make this data persistent, dumping to a file and IndexedDB.
 
 ### file dump
-There is a function to dump this data to a file, ``stm.dump()``. It will open a download dialog that stores a textual dump of the data in the stm.DataStore. This dump can be loaded back into memory using the ``stm.file_upload`` function. It is used via an input type file element.
+There is a function to dump this data to a file, ``stm.dump()``. It will open a download dialog that stores a textual dump of the data in the stm.DataStore. You can pass one or more object types you want to export. For details look at the stm.dump function description on the [stm functions page](stm-functions). This dump can be loaded back into memory using the ``stm.file_upload`` function. It is used via an input type file element.
 
 ```
 <input type='file' onchange='stm.file_upload'>
 ```
 
-If a dump file is selected via this file dialog, it will be parsed and the contents loaded into the stm.DataStore.
+If a dump file is selected via this file dialog, it will be parsed and the contents loaded into the stm.DataStore. You can also load data into stm through the init function via the ``data`` parameter.
 
 ### IndexedDB
-To use IndexedDB you need to configure stm to do so. 
+To use IndexedDB you need to configure stm to do so. In the init function, set the property ``useDB`` to true. You can specify name for the IndexedDB via the property ``dbName`` or let it default to stm. If the current webpage has an IndexedDB of that name, the data in it will be loaded into the stm.DataStore.
+
+To save the current status of the stm.DataStore into the IndexedDB, use the ``stm.dump`` method. Passing true as the first parameter enables the dump to IndexedDB. The second parameter is the optional database name, again defaulting to stm.
 
 ## REST API connection
 The stm module can connect to and query REST API resources that offer data. 
