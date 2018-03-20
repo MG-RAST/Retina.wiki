@@ -80,7 +80,8 @@ In the head section of the HTML document we load the bootstrap style and the bas
 
 The next part is the application initialization. Since we need to make sure this happens after all content of the page, including all javascript files are loaded, we use the jQuery document ready function.
 
-```<!--initialization-->
+```html
+<!--initialization-->
     <script type="text/javascript">
     jQuery(document).ready(function() {
 	stm.init({});
