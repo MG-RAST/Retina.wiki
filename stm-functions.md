@@ -8,7 +8,7 @@ _stm.add_repository(
     'auth': false,
     'isDefault': false } )_
 
-Adds a repository to the repository list. The parameters 
+Adds a repository to the repository list. The ``url`` and ``name`` parameters are required and specify the base URL of the REST API and the identifier in the repository list respectively. The ``description`` is an optional descriptive string. The boolean ``auth`` defines whether data requests to the repository are sent with the ``stm.authHeader`` or not. If there is more than one repository, the ``isDefault`` parameter sets the default repository to be used if an identifier is omitted in the ``stm.get_objects`` method.
 ***
 ### remove_repository
 
@@ -24,9 +24,17 @@ Sets the repository ``name`` to be the default.
 ***
 ### get_objects
 
-__stm.get_objects(parameters)_
+__stm.get_objects( {
+  'repository': repository,
+  'type': type,
+  'id': id,
+  'options': options,
+  'method': 'GET',
+  'errorCallback': errorCallback } )_
 
-Retrieves data from a REST API.
+Retrieves data from a REST API. The only required parameter is ``type``. The ``repository`` parameter is the name identifier in the repository list. It will default to the ``stm.default_repository``. If there is only one repository in the list, it automatically becomes the default.
+
+The ``id`` parameter specifies the data identifier to be retrieved. This is optional in the case of passing the ``options`` parameter to perform a query (which will return multiple datasets). The request method of the call can be set via the ``method`` parameter and defaults to ``GET``. The optional ``errorCallback`` parameter expects a function which will be called if the API returns an error.
 ## IndexedDB
 ### readHardStorage
 
