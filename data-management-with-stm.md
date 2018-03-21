@@ -39,7 +39,7 @@ The stm module can connect to and query REST API resources that offer data. In t
 
 ```javascript
 stm.init( { 'DataRepositories': [
-    { url: 'http://some.api.org/,
+    { url: 'http://some.api.org/',
       name: 'mydata',
       description: 'the database that holds my data',
       auth: false,
