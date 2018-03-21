@@ -52,18 +52,37 @@ The ``data`` object holds the data to be imported.
 ***
 ### file_upload
 
+_stm.file_upload(event, callback_function, callback_parameters)_
+
+If set as the ``onchange`` function of a file input element this function allows the upload of data into ``stm.DataStore``. ``event`` is the onchange event of the input. If you specify a ``callback_function``, it will be called as soon as the import is complete, passing the optional ``callback_parameters``.
 ***
 ### dump
 
+_stm.dump(useDB, dbName, key)_
+
+Dumps the contents of ``stm.DataStore`` to a file. If ``useDB`` is set to true, the contents of the IndexedDB ``dbName`` will be dumped instead of ``stm.DataStore``. ``dbName`` defaults to ``stm``. If ``useDB`` is false, you can pass a single or an array of keys via the ``key`` parameter (scalar or array will be auto-detected). In this case only the specified object types will be dumped.
 ***
 ### saveAs
 
+_stm.saveAs(data, filename, raw, prefix, returnAnchor)_
+
+Creates a save as file download dialog that allows the user to save the string ``data`` from memory to a file on disk. If ``raw`` is true, the ``data`` will not be changed. Otherwise it will be converted to Base64. To determine data-type pass a ``prefix``, otherwise it will default to 'data:application/octet-stream;base64,'. The function creates an anchor that is appended to the DOM and clicked to trigger the download and removed from the DOM after that. If ``returnAnchor`` is set to true, the anchor will not be appended to the DOM but returned by the function as a string. The filename can be set via the ``filename`` parameter.
 ***
 ## Data Management
 ### delete_object
 
+_stm.delete_object(type, id)_
+
+Deletes the object with the identifier ``id`` from object type ``type`` from ``stm.DataStore``.
 ***
 ### delete_objects
 
+_stm.delete_objects(type, ids)_
+
+Deletes all objects with the identifiers in the array ``ids`` from object type ``type`` from ``stm.DataStore``.
 ***
 ### delete_object_type
+
+_stm.delete_object_type(type)_
+
+Deletes the object type ``type`` from ``stm.DataStore``.
