@@ -33,10 +33,10 @@ The shockbrowse widget is a customizable file-browser like user interface to a [
 * showTopSection - boolean whether the top section is visible, default is true
 
 * customButtons - array of objects that represent buttons in the toolbar. The objects have the properties:
-** title - string to be set as hover over title of the button
-** id - string, optional, will be set as the id attribute of the button
-** image - string, the path to the image the button should show
-** callback - function, the function to be called when the button is clicked
+  * title - string to be set as hover over title of the button  
+  * id - string, optional, will be set as the id attribute of the button  
+  * image - string, the path to the image the button should show  
+  * callback - function, the function to be called when the button is clicked  
 
 * detailType - one of [ info, attributes, acl, preview ] indicating the initial display when selecting a file, default is info
 
@@ -75,12 +75,12 @@ The shockbrowse widget is a customizable file-browser like user interface to a [
 * fileDoneAttributes - object of attributes to set for any uploaded file, default is {}
 
 * fileSectionColumns - array of objects with the following attributes:
-** path - string of the path within the node (i.e. file.name) to the attribute to list
-** name - string to be displayed as the column header
-** width - HTML width string of the column, percentage values are advised
-** type  - type of the column for formatting, supported values are date, size, file and string
-** align - HTML align value of the column
-** sortable - boolean whether this column may be sorted by clicking on the column header
+  * path - string of the path within the node (i.e. file.name) to the attribute to list  
+  * name - string to be displayed as the column header  
+  * width - HTML width string of the column, percentage values are advised  
+  * type  - type of the column for formatting, supported values are date, size, file and string  
+  * align - HTML align value of the column  
+  * sortable - boolean whether this column may be sorted by clicking on the column header  
 
 * enableDrag - boolean whether to allow dragging of file objects
 
