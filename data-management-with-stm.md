@@ -50,9 +50,11 @@ stm.init( { 'DataRepositories': [
 Then you can use the ``stm.get_objects`` function to retrieve data. Simply pass an object type and an id for a single data instance or options for a query. The function returns a promise that fulfills when all data has been received and is available in ``stm.DataStore``. You can even add a DOM element with the id ``progressIndicator`` to get a progress bar.
 
 ```javascript
-stm.get_objects( { 'type': 'user', 'options': { 'offset': 0, 'limit': 10 } } ).then( function () {
-  alert(JSON.stringify(stm.DataStore.user, true, 1));
-} );
+stm.get_objects( { 'type': 'user', 'options': { 'offset': 0, 'limit': 10 } } ).then( 
+  function () {
+    alert(JSON.stringify(stm.DataStore.user, true, 1));
+  }
+);
 ```
 
 If the data resource requires authentication, you can set ``stm.authHeader`` during run time to hold the authentication header and set the ``auth`` property of the data repository to ``true``. It will then be sent along with any ``stm.get_objects`` request.
