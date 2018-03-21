@@ -35,6 +35,8 @@ _stm.get_objects( {
 Retrieves data from a REST API. The only required parameter is ``type``. The ``repository`` parameter is the name identifier in the repository list. It will default to the ``stm.default_repository``. If there is only one repository in the list, it automatically becomes the default.
 
 The ``id`` parameter specifies the data identifier to be retrieved. This is optional in the case of passing the ``options`` parameter to perform a query (which will return multiple datasets). The request method of the call can be set via the ``method`` parameter and defaults to ``GET``. The optional ``errorCallback`` parameter expects a function which will be called if the API returns an error.
+
+The function returns a promise that fulfills when the data has been added to ``stm.DataStore``.
 ## IndexedDB
 ### readHardStorage
 
