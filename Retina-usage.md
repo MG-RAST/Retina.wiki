@@ -16,13 +16,17 @@ _Retina.load_renderer()_
 _Retina.load_widget()_
 
 ***
+### load_library
+
+_Retina.load_library(path)_
+
+***
 ## Properties
 ### RendererInstances
 
 ***
 ### WidgetInstances
 
-***
 ## Renderer
 ### create
 
@@ -33,7 +37,6 @@ _Renderer.create()_
 
 _Renderer.display()_
 
-***
 ## Widget
 ### create
 
