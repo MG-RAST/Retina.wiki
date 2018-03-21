@@ -1,4 +1,5 @@
 ## login
+The login widget offers a login interface for one or multiple authentication providers which performs the login and then displays user data.
 ## shockbrowse
 The shockbrowse widget is a customizable file-browser like user interface to a [SHOCK server](https://github.com/MG-RAST/Shock).
 
