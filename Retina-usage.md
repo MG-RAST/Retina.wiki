@@ -1,6 +1,6 @@
 For a hands-on about how to use widgets and renderers in Retina please refer to the [widgets and renderers tutorial](widgets-and-renderers). This page lists the management functions and their parameters.
 
-## Retina
+## Functions
 ### init
 
 _Retina.init()_
@@ -16,5 +16,25 @@ _Retina.load_renderer()_
 _Retina.load_widget()_
 
 ***
+## Properties
 ## Renderer
+### create
+
+_Renderer.create()_
+
+***
+### display
+
+_Renderer.display()_
+
+***
 ## Widget
+### create
+
+_Widget.create()_
+
+***
+### display
+
+_Widget.display()_
+
