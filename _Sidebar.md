@@ -4,6 +4,7 @@
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
 # [Retina](Retina)
+* [usage](Retina-usage)
 * [basic functions](Retina-basic-functions)
 * [matrix functions](Retina-matrix-functions)
 * [prototypes](Retina-prototypes)
