@@ -35,7 +35,25 @@ To save the current status of the stm.DataStore into the IndexedDB, use the ``st
 For more details on how to use the IndexedDB with stm, check out the according function descriptions on the [stm functions page](stm-functions).
 
 ## REST API connection
-The stm module can connect to and query REST API resources that offer data. In the ``stm.init`` function you can add a repository.
+The stm module can connect to and query REST API resources that offer data. In the ``stm.init`` function you can add a repository. You can also do it at a later time using the ``stm.add_repository`` function.
+
+```javascript
+stm.init( { 'DataRepositories': [
+    { url: 'http://some.api.org/,
+      name: 'mydata',
+      description: 'the database that holds my data',
+      auth: false,
+      isDefault: true
+  ] } );
+```
+
+Then you can use the ``stm.get_objects`` function to retrieve data. Simply pass an object type and an id for a single data instance or options for a query. The function returns a promise that fulfills when all data has been received and is available in ``stm.DataStore``. You can even add a DOM element with the id ``progressIndicator`` to get a progress bar.
+
+```javascript
+stm.get_objects( { 'type': 'user', 'options': { 'offset': 0, 'limit': 10 } } ).then( function () {
+  alert(JSON.stringify(stm.DataStore.user, true, 1));
+} );
+```
 
 ## functions
 For a list of all stm functions refer to the [stm functions page](stm-functions).
