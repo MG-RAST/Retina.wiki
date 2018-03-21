@@ -1,8 +1,14 @@
 ## REST API repository
 ### add_repository
 
-_stm.add_repository(parameters)_
+_stm.add_repository(
+  { 'url': url,
+    'name': name,
+    'description': description,
+    'auth': false,
+    'isDefault': false } )_
 
+Adds a repository to the repository list. The parameters 
 ***
 ### remove_repository
 
