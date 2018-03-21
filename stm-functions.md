@@ -24,7 +24,7 @@ Sets the repository ``name`` to be the default.
 ***
 ### get_objects
 
-__stm.get_objects( {
+_stm.get_objects( {
   'repository': repository,
   'type': type,
   'id': id,
