@@ -17,6 +17,12 @@ _Retina.load_widget()_
 
 ***
 ## Properties
+### RendererInstances
+
+***
+### WidgetInstances
+
+***
 ## Renderer
 ### create
 
