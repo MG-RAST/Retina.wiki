@@ -3,6 +3,7 @@
 * [getting started](getting-started)
 * [widgets and renderers](widgets-and-renderers)
 * [data management with stm](data-management-with-stm)
+* [extended example](extended-example)
 # [Retina](Retina)
 * [usage](Retina-usage)
 * [basic functions](Retina-basic-functions)
