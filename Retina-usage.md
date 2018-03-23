@@ -3,23 +3,27 @@ For a hands-on about how to use widgets and renderers in Retina please refer to 
 ## Functions
 ### init
 
-_Retina.init()_
+_Retina.init(params)_
 
+Initialized the path variables of Retina. Any path parameter is optional. You can set ``library_resource`` which defaults to  ``Retina/js``, ``renderer_resource`` which defaults to ``Retina/renderers`` and ``widget_resource`` which defaults to ``widgets``.
 ***
 ### load_renderer
 
-_Retina.load_renderer()_
+_Retina.load_renderer(name, synch)_
 
+Loads the renderer ``name`` from ``Retina.renderer_resource`` into memory. If you want to load a renderer from a different path than ``Retina.renderer_resource``, pass an object ``{ 'name': rendererName, 'resource': pathToRenderer }``. The function returns a promise that fulfills when the renderer is loaded. At that point the dependencies in ``Renderer.about.requires`` are loaded as well. If ``synch`` is true, the function will not return a promise but will run synchronously instead. When the renderer is loaded, an instance will be stored in ``Retina.RendererInstances[name][0]`` as a reference for new instances.
 ***
 ### load_widget
 
-_Retina.load_widget()_
+_Retina.load_widget(name)_
 
+Loads the widget ``name`` from ``Retina.widget_resource`` into memory. If you want to load a widget from a different path than ``Retina.widget_resource``, pass an object ``{ 'name': widgetName, 'resource': pathToWidget }`` as ``name``. When the widget is loaded, the dependencies in ``Widget.setup`` will be loaded as well and the reference instance ``Retina.WidgetInstances[name][0]`` will be created. The function returns a promise that fulfills when the widget is loaded.
 ***
 ### load_library
 
-_Retina.load_library(path)_
+_Retina.load_library(name)_
 
+Loads the javascript library ``name`` from ``Retina.library_resource``. For external libraries on a different host ``name`` must be the full URI of the library. Returns a promise that fulfills when the library is loaded.
 ***
 ## Properties
 ### RendererInstances
