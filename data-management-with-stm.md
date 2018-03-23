@@ -59,5 +59,8 @@ stm.get_objects( { 'type': 'user', 'options': { 'offset': 0, 'limit': 10 } } ).t
 
 If the data resource requires authentication, you can set ``stm.authHeader`` during run time to hold the authentication header and set the ``auth`` property of the data repository to ``true``. It will then be sent along with any ``stm.get_objects`` request.
 
-## functions
 For a list of all stm functions refer to the [stm functions page](stm-functions).
+
+In the next section we explore
+
+ [>> a complex example]
