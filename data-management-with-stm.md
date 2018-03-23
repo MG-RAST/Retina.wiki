@@ -63,4 +63,4 @@ For a list of all stm functions refer to the [stm functions page](stm-functions)
 
 In the next section we explore
 
- [>> a complex example]
+ [>> an extended example](extended-example)
