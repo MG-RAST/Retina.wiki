@@ -18,8 +18,9 @@ Essentially this is the same setup as before, except that the widget name has ch
 
 ```html
 <div class="container">
-    <div style="text-align: center;"><h2>Welcome to the Bookstore</h2></div>
-        <div id="content"></div>
+    <div style="text-align: center;">
+        <h2>Welcome to the Bookstore</h2>
     </div>
+    <div id="content"></div>
 </div>
 ```
