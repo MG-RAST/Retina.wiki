@@ -2,8 +2,7 @@
 * boxplot
 * cvfield
 * deviationplot
-* donut.js
-* example
+* donut
 * graph
 * groupselect
 * heatmap
@@ -20,5 +19,5 @@
 * stmbrowse
 * svg
 * svg2
-* table
+* [table](Table-Renderer)
 * tree
