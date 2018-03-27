@@ -3,7 +3,7 @@ The Shockbrowser is a Retina widget that allows a finder / explorer like view an
 
 You can add custom views and preset filters, virtual directories, custom buttons and more. The next section provides a short tutorial on Shockbrowser customization. The final section lists all options with descriptions and defaults.
 
-### shockbrowser customization
+### shockbrowser basic setup
 To add a shockbrowser to your page you only need a very minimal setup. All that is required is the base URL of a SHOCK data server and a target div on the web page. Lets assume you have the setup from the basic tutorial with some slight modifications.
 
 ```html
@@ -64,6 +64,26 @@ RetinaConfig = {
   "shock_url": "http://my.shock.url"
 }
 ```
+
+### views
+In the default setup the Shockbrowser main window is separated into three parts. From left to right it has a filter section, a file list and a detail view. Above the main window is a toolbar, below is a status bar. Per default the bar between the file list and detail view can be dragged. The bottom left corner of the status bar allows resizing of the entire widget.
+
+The filter section shows a customizable list of default filter attributes and a filter text box. Adding a filter displays a button to remove the filter, there is also a remove all filters option. Filters of the same key will replace the existing filter. The filter section can optionally show folder filters, which are an implementation of virtual directories.
+
+The file list section shows a tabular view of all files that meet the current filter criteria. A defined number of these are loaded at a time. If more than 100 (this number can be customized) files match the current filter, scrolling to the bottom of the list will trigger loading of an additional 100 entries, which are appended to the list. There is a default set of columns in the list, but these can be changed. There is also a setting for the with of these columns. Clicking one or multiple files triggers a detail view.
+
+The detail section shows one of a set of detail views of the currently selected file(s). There are four different views, one of which can be customized. The info view shows basic information of the current node. The attributes view shows all attributes of the node and optionally allows to edit them. The acl view shows the permissions of the node and allows deletion and creation of them. The preview view shows a preview of the file associated with the node. There are some default previews, but the file types for the preview can be extended. This view can be customized to provide a programmer specified view of the node or the associated file.
+
+The toolbar at the top has buttons for upload, download and refresh, as well as select buttons for the current view. There is an option to add custom buttons here.
+
+The status bar shows status information, e.g. how many nodes are shown out of how many match the filter criteria. A lock symbol indicates whether authentication is currently active or not. The very right features the resize corner.
+
+### features
+The Shockbrowser features chunking of uploads. The chunk-size can be selected at configuration and at run-time. If chunking is enabled, resuming of file upload is supported after the last completed chunk.
+
+After a completed file upload the Shockbrowser can automatically calculate an MD5 sum of the file on the client side and compare it with the MD5 sum reported by the SHOCK server to make sure the data has not been corrupted during upload.
+
+For a complete list of features, please take a look at the options in the following section.
 
 ### options
 * **shockBase** - URL of the SHOCK server to interact with, default is ``RetinaConfig.shock_url``
