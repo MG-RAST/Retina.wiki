@@ -1,3 +1,5 @@
+name | image
+--- | ---
 acl.png | ![image](https://github.com/MG-RAST/Retina/raw/master/images/acl.png)
 analysis.png | ![image](https://github.com/MG-RAST/Retina/raw/master/images/analysis.png)
 api.png | ![image](https://github.com/MG-RAST/Retina/raw/master/images/api.png)
