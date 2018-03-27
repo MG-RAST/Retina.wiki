@@ -1,3 +1,70 @@
+### overview
+The Shockbrowser is a Retina widget that allows a finder / explorer like view and access to a SHOCK data store. It is highly configurable to support multiple views on the data, like node information, permissions and previews of attached files. It allows for upload, download and deletion of files as well as editing of node attributes and permissions.
+
+You can add custom views and preset filters, virtual directories, custom buttons and more. The next section provides a short tutorial on Shockbrowser customization. The final section lists all options with descriptions and defaults.
+
+### shockbrowser customization
+To add a shockbrowser to your page you only need a very minimal setup. All that is required is the base URL of a SHOCK data server and a target div on the web page. Lets assume you have the setup from the basic tutorial with some slight modifications.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+    <title>Retina Turorial</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    
+    <!-- bootstrap style-->
+    <link rel="stylesheet" href="Retina/css/bootstrap.min.css">
+    
+    <!-- json-editor style-->
+    <link rel="stylesheet" href="Retina/css/jsoneditor.mins.css">
+
+    <!-- custom style-->
+    <link rel="stylesheet" href="css/tutorial.css">
+    
+    <!-- javascript files-->
+    <script type="text/javascript" src="Retina/js/stm.js"></script>
+    <script type="text/javascript" src="Retina/js/retina.js"></script>
+    <script type="text/javascript" src="Retina/js/jquery.min.js"></script>
+    <script type="text/javascript" src="Retina/js/bootstrap.min.js"></script>
+
+    <!-- config file-->
+    <script type="text/javascript" src="js/config.js"></script>
+    
+    <!--initialization-->
+    <script type="text/javascript">
+    jQuery(document).ready(function() {
+	stm.init({});
+        Retina.init({ widget_resource: "widgets" });
+        Retina.load_widget("shockbrowse").then( function () {
+            Retina.Widget.create("shockbrowse", { "target": document.getElementById("content")});
+        });
+    });
+    </script>
+    
+  </head>
+  <body>
+    <div class="container">
+        <h2>Shockbrowser Demo</h2>    
+
+        <div id="content"></div>
+    </div>
+  </body>
+</html>
+```
+
+A few things are modified from the basic setup. One additional stylesheet is loaded, ``jsoneditor.min.css``. It contains the styles for the JSON editor that is used to view and edit node attributes. The HTML content is wrapped in a class container div from bootstrap, which makes it look a little nicer. Finally we obviously do not want to load and create the tutorial widget, but the shockbrowse widget. Please note that it is entirely possible to load multiple different widgets onto the same page.
+
+The final configuration you have to make is providing the URL of the SHOCK data server. Per default, the shockbrowse widget looks at the ``RetinaConfig.shock_url`` variable. So we make our ``config.js`` look like this (exchange ``my.shock.url`` with the base URL of you shock server).
+
+```javascript
+RetinaConfig = {
+  "shock_url": "http://my.shock.url"
+}
+```
+
 ### options
 * shockBase - URL of the SHOCK server to interact with, default is config.js-shock_url
 * width - width of the browser in pixel, default is 1550
