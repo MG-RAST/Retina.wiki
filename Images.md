@@ -1,1 +1,1 @@
-![alt text][images/loading.gif]
+[alt text](../blob/master/images/loading.gif)
