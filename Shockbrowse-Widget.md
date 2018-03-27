@@ -57,7 +57,7 @@ To add a shockbrowser to your page you only need a very minimal setup. All that 
 
 A few things are modified from the basic setup. One additional stylesheet is loaded, ``jsoneditor.min.css``. It contains the styles for the JSON editor that is used to view and edit node attributes. The HTML content is wrapped in a class container div from bootstrap, which makes it look a little nicer. Finally we obviously do not want to load and create the tutorial widget, but the shockbrowse widget. Please note that it is entirely possible to load multiple different widgets onto the same page.
 
-The final configuration you have to make is providing the URL of the SHOCK data server. Per default, the shockbrowse widget looks at the ``RetinaConfig.shock_url`` variable. So we make our ``config.js`` look like this (exchange ``my.shock.url`` with the base URL of you shock server).
+The final configuration you have to make is providing the URL of the SHOCK data server. Per default, the shockbrowse widget looks at the ``RetinaConfig.shock_url`` variable. So we make our ``config.js`` look like this (exchange ``http://my.shock.url`` with the base URL of you shock server).
 
 ```javascript
 RetinaConfig = {
