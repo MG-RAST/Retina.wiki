@@ -1,3 +1,5 @@
+These images are located in the ``Retina/images`` directory.
+
 name | image
 --- | ---
 acl.png | ![image](https://github.com/MG-RAST/Retina/raw/master/images/acl.png)
