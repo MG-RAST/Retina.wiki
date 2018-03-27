@@ -1,0 +1,1 @@
+Retina rolls out with a set of external resources. In addition to jQuery and Bootstrap there is a set of icon style images and a set of javascript libraries for common web-app tasks.
