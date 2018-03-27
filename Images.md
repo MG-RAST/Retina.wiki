@@ -1,1 +1,6 @@
-![alt text](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
+loading ![loading](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
+loading ![loading](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
+loading ![loading](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
+loading ![loading](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
+loading ![loading](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
+loading ![loading](https://github.com/MG-RAST/Retina/raw/master/images/loading.gif)
