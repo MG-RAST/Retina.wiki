@@ -1,7 +1,4 @@
 The following list of renderers are shipped with Retina. For options and details click the name of the according renderer.
-### [arranger](Arranger-Renderer)
-
-***
 ### [boxplot](Boxplot-Renderer)
 
 ***
