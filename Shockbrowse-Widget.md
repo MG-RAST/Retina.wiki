@@ -1,4 +1,4 @@
-![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/table.png)  
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/shockbrowse.png)  
 ### overview
 The Shockbrowser is a Retina widget that allows a finder / explorer like view and access to a SHOCK data store. It is highly configurable to support multiple views on the data, like node information, permissions and previews of attached files. It allows for upload, download and deletion of files as well as editing of node attributes and permissions.
 
