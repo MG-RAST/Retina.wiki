@@ -1,5 +1,6 @@
 The following list of renderers are shipped with Retina. For options and details click the name of the according renderer.
 ### [boxplot](Boxplot-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/boxplot.png)  
 
 ***
 ### [cvfield](CVField-Renderer)
@@ -24,6 +25,7 @@ The following list of renderers are shipped with Retina. For options and details
 
 ***
 ### [listselect](Listselect-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/listselect.png)  
 
 ***
 ### [matrix](Matrix-Renderer)
@@ -48,6 +50,7 @@ The following list of renderers are shipped with Retina. For options and details
 
 ***
 ### [slider](Slider-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/slider.png)  
 
 ***
 ### [stmbrowse](STM-Browse-Renderer)
