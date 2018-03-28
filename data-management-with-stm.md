@@ -59,6 +59,8 @@ stm.get_objects( { 'type': 'user', 'options': { 'offset': 0, 'limit': 10 } } ).t
 
 If the data resource requires authentication, you can set ``stm.authHeader`` during run time to hold the authentication header and set the ``auth`` property of the data repository to ``true``. It will then be sent along with any ``stm.get_objects`` request.
 
+The ``stm.get_objects`` method expects the return data from the API to be in a certain format. It needs to return a JSON object with some keys that represent status information and an array of data items that match the query. The default names are ``total_count`` for the total number of items that the query returns, ``id`` for the attribute in the data items that is the unique key and ``data`` for the array that holds the data items. You can add these keys to the attributes of the data repository and map them to different keys.
+
 For a list of all stm functions refer to the [stm functions page](stm-functions).
 
 In the next section we explore
