@@ -1,3 +1,4 @@
+Retina ships with a set of pre-built widgets, some of which are listed below. Click the widget title for more detailed information.
 ### [login](Login-Widget)
 The login widget offers a login interface for one or multiple authentication providers which performs the login and then displays user data.
 ***
