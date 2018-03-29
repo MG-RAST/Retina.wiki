@@ -27,7 +27,7 @@ Creates a heatmap-graph image.
 ### [plot](Plot-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/plot.png)  
 
-Renders a plot image.
+Renders a plot.
 ***
 ### [groupselect](Groupselect-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/groupselect.png)  
