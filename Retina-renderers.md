@@ -42,7 +42,7 @@ Provides a select list that allows the selection of one or multiple data items t
 ### [matrix](Matrix-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/matrix.png)  
 
-Creates a matrix image.
+Renders a matrix of data in a table. The values are highlighted in a colored circle with the relative abundance determining the opacity.
 ***
 ### [paragraph](Paragraph-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/paragraph.png)  
