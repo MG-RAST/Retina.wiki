@@ -37,7 +37,7 @@ Provides a select list that allows the selection of one or multiple data items t
 ### [listselect](Listselect-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/listselect.png)  
 
-Interface to select a list of items that allows filtering and options to use synchronous or asynchronous data.
+Provides a select list that allows the selection of one or multiple data items that can be filtered by their attributes. The attribute to be filtered will be displayed as the label in the selection list. Filters can be chained by pressing the enter key in the filter box.
 ***
 ### [matrix](Matrix-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/matrix.png)  
