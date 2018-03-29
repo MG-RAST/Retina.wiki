@@ -17,7 +17,7 @@ Creates a donut-chart image.
 ### [graph](Graph-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/graph.png)  
 
-Creates a line-graph image.
+Displays a graph of pie / bar charts with an optional legend.
 ***
 ### [heatmap](Heatmap-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/heatmap.png)  
