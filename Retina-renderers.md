@@ -66,4 +66,4 @@ Displays a browsable, filterable table with clickable cells / rows. A table is s
 ### [tree](Tree-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/tree.png)  
 
-Renders a filterable, browseable tree view.
+Displays a searchable, collapsible tree view. The nodes displayed in this tree must be an acyclic, directed, rooted graph.
