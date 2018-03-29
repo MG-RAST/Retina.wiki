@@ -1,5 +1,7 @@
-![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/donut.png)  
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/deviationplot.png)  
 
-Creates a donut-chart image.
+Creates a deviation-plot image given a list of numbers.
 
 ### options
+* **width** - Width of the graph in pixel. Default is ``400``.
+* **height** - Height of the graph in pixel. Default is ``80``.
