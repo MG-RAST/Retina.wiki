@@ -47,7 +47,7 @@ Renders a matrix of data in a table. The values are highlighted in a colored cir
 ### [paragraph](Paragraph-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/paragraph.png)  
 
-Renders a list of paragraphs.
+Displays a text structure in an HTML formatted way.
 ***
 ### [progress](Progress-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/progress.png)  
