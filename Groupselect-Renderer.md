@@ -15,7 +15,7 @@ Provides a select list that allows the selection of one or multiple data items t
 * **groups** *(HASH of ARRAY of STRING)* - Hash of group names pointing to an array of data item ids.
 * **synchronous** *(BOOLEAN)* - This is true by default. If set to false, the listselect expects its data to be set, filtered and browsed externally. It will issue a callback to the navigation callback function on any of those events, expecting an external data update.
 * **navigation_callback** *(FUNCTION)* - The function to be called when a navigation / filter action is issued and the listselect is in asynchronous state (synchronous set to false). It will be passed either a string (``more``, ``reset``) or an object that can contain one of the following structures:
-  ``{ query: [ { searchword: $filter_value, field: $column_name_to_search, comparison: $comparison_operator }, ... ]
-      limit: $number_of_rows_per_page }``
+  ``{ query: [ { searchword: $filter_value, field: $column_name_to_search, comparison: $comparison_operator }, ... ] }``  
+  ``{ limit: $number_of_rows_per_page }``  
 * **asynch_limit** *(INTEGER)* - The number of items initially loaded in asynchronous mode, default is ``100``.
 * **asynch_filter_min_length** *(INTEGER)* - The number of characters that need to be entered into the filter before the filter callback is performed. Default is ``3``.
