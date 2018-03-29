@@ -10,3 +10,4 @@ Creates a box-plot image.
 * **titles** - Array of titles for the boxes. Default is ``[]``.
 * **title** - Title of the graphix. Default is ``null``.
 * **orientation** - Orientation of the boxes, either ``horizontal`` or ``vertical``. Default ``vertical``.
+* **data** - List of lists of numbers. Each list represents one box.
