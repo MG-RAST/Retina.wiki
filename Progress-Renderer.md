@@ -1,12 +1,15 @@
-'width' : 400,
-		'radius': 10,
-		'border': 2,
-		'placement': "bottom"
-	    },
-	},
-	exampleData: function () {
-	    return { "data": [ { "name": "project", "title": "project", "content": "Your project data is complete." },
-			       { "name": "sample", "title": "sample", "content": "You have completed 3 out of 10 steps for the sample section." },
-			       { "name": "library", "title": "library", "content": "You still need to complete the library section." } ],
-		     "currentStep": 1,
-		     "fraction": 0.3 };
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/progress.png)  
+
+Renders a status image of a progress with hover overs.
+
+### options
+* **width** - Default is ``400``
+* **radius** - Default is ``10``
+* **border** - Default is ``2``
+* **placement** - Default is ``bottom``
+* **data** - Array of objects that represent milestones in the progress. The objects have the following properties:
+  * **name** - name of the milestone
+  * **title** - title of the milestone
+  * **content** - the text displayed in the hoverover
+* **currentStep* - integer representing the currently active step
+* **fraction** - float representing the progress of the current step. This will represent the marker position, ``0`` meaning no progress and ``1`` complete.
