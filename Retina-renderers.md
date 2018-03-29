@@ -3,9 +3,6 @@ The following list of renderers are shipped with Retina. For options and details
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/boxplot.png)  
 
 ***
-### [cvfield](CVField-Renderer)
-
-***
 ### [deviationplot](Deviation-Plot-Renderer)
 
 ***
@@ -21,9 +18,6 @@ The following list of renderers are shipped with Retina. For options and details
 ### [heatmap](Heatmap-Renderer)
 
 ***
-### [listgenerator](Listgenerator-Renderer)
-
-***
 ### [listselect](Listselect-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/listselect.png)  
 
@@ -31,16 +25,7 @@ The following list of renderers are shipped with Retina. For options and details
 ### [matrix](Matrix-Renderer)
 
 ***
-### [metadata](Metadata-Renderer)
-
-***
-### [notebook](Notebook-Renderer)
-
-***
 ### [paragraph](Paragraph-Renderer)
-
-***
-### [pdf](PDF-Renderer)
 
 ***
 ### [plot](Plot-Renderer)
@@ -54,12 +39,6 @@ The following list of renderers are shipped with Retina. For options and details
 
 ***
 ### [stmbrowse](STM-Browse-Renderer)
-
-***
-### [svg](SVG-Renderer)
-
-***
-### [svg2](SVG2-Renderer)
 
 ***
 ### [table](Table-Renderer)
