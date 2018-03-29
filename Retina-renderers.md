@@ -2,50 +2,62 @@ The following list of renderers are shipped with Retina. For options and details
 ### [boxplot](Boxplot-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/boxplot.png)  
 
+Creates a box-plot image.
 ***
 ### [deviationplot](Deviation-Plot-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/deviationplot.png)  
 
+Creates a deviation-plot image.
 ***
 ### [donut](Donut-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/donut.png)  
 
+Creates a donut-chart image.
 ***
 ### [graph](Graph-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/graph.png)  
 
-***
-### [groupselect](Groupselect-Renderer)
-![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/groupselect.png)  
-
+Creates a line-graph image.
 ***
 ### [heatmap](Heatmap-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/heatmap.png)  
 
-***
-### [listselect](Listselect-Renderer)
-![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/listselect.png)  
-
-***
-### [matrix](Matrix-Renderer)
-![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/matrix.png)  
-
-***
-### [paragraph](Paragraph-Renderer)
-![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/paragraph.png)  
-
+Creates a heatmap-graph image.
 ***
 ### [plot](Plot-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/plot.png)  
 
+Renders a plot image.
+***
+### [groupselect](Groupselect-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/groupselect.png)  
+
+Interface to select a subset of items from a list and create one or more groups.
+***
+### [listselect](Listselect-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/listselect.png)  
+
+Interface to select a list of items that allows filtering and options to use synchronous or asynchronous data.
+***
+### [matrix](Matrix-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/matrix.png)  
+
+Creates a matrix image.
+***
+### [paragraph](Paragraph-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/paragraph.png)  
+
+Renders a list of paragraphs.
 ***
 ### [progress](Progress-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/progress.png)  
 
+Renders a status image of a progress with hover overs.
 ***
 ### [slider](Slider-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/slider.png)  
 
+Renders a slider control for selecting numbers.
 ***
 ### [table](Table-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/table.png)  
@@ -53,3 +65,5 @@ Displays a browsable, filterable table with clickable cells / rows. A table is s
 ***
 ### [tree](Tree-Renderer)
 ![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/tree.png)  
+
+Renders a filterable, browseable tree view.
