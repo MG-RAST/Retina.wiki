@@ -4,18 +4,23 @@ The following list of renderers are shipped with Retina. For options and details
 
 ***
 ### [deviationplot](Deviation-Plot-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/deviationplot.png)  
 
 ***
 ### [donut](Donut-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/donut.png)  
 
 ***
 ### [graph](Graph-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/graph.png)  
 
 ***
 ### [groupselect](Groupselect-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/groupselect.png)  
 
 ***
 ### [heatmap](Heatmap-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/heatmap.png)  
 
 ***
 ### [listselect](Listselect-Renderer)
@@ -23,15 +28,19 @@ The following list of renderers are shipped with Retina. For options and details
 
 ***
 ### [matrix](Matrix-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/matrix.png)  
 
 ***
 ### [paragraph](Paragraph-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/paragraph.png)  
 
 ***
 ### [plot](Plot-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/plot.png)  
 
 ***
 ### [progress](Progress-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/progress.png)  
 
 ***
 ### [slider](Slider-Renderer)
@@ -39,6 +48,7 @@ The following list of renderers are shipped with Retina. For options and details
 
 ***
 ### [stmbrowse](STM-Browse-Renderer)
+![image](https://github.com/MG-RAST/Retina/raw/master/tutorial/stmbrowse.png)  
 
 ***
 ### [table](Table-Renderer)
