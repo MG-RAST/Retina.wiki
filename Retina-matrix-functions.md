@@ -64,3 +64,9 @@ Returns the distance matrix of ``matrix``. The ``measure`` defaults to euclidean
 _Retina.copyMatrix(matrix)_
 
 Returns a copy of ``matrix`` which does not maintain a reference to the original.
+***
+### roundMatrix
+
+_Retina.roundMatrix(matrix, precision)_
+
+Returns ``matrix`` with every entry rounded to ``precision``.
