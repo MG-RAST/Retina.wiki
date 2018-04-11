@@ -124,3 +124,9 @@ Returns the decimal value of a hexadecimal number.
 _Retina.md5(string)_
 
 Returns the md5 sum of a string.
+***
+### round
+
+_Retina.round(number, precision)_
+
+Returns ``number`` rounded to ``precision``.
